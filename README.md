@@ -16,9 +16,11 @@ Preparar a base para projetos de Análise de Dados e Cibersegurança.
 
 ## Conteúdo
 
-Gerador de Senha
-Verificador de Senha
-Lista de Tarefas
+- Gerador de Senha
+
+- Verificador de Senha
+
+- Lista de Tarefas
 
 ## Observação
 Este repositório funciona como meu laboratório de aprendizado. Projetos mais completos e voltados para portfólio serão publicados em repositórios específicos.
